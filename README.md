@@ -1,4 +1,4 @@
-# VPS Monitor
+# Agentic VPS Monitoring system
 
 Self-hosted system that builds and maintains the **memory** of an application running on one or more VPSes:
 a knowledge graph, short summaries and log suggestions. A Monitoring Agent uses this memory to investigate
