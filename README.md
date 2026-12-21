@@ -15,7 +15,7 @@ production problems and write reports.
 ## Install (Debian 12+, main server)
 
 ```bash
-git clone https://github.com/Yasminamansour/Minot.git && cd Minot
+git clone https://github.com/Yasminamansour/vpsmon.git && cd vpsmon
 ```
 
 ```bash
